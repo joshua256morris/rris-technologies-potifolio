@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rris Technologies | Innovative Software Solutions</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+  <!-- Our Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <!-- logo container; image is sized via CSS so it doesn't overflow -->
+    <div class="logo">
+      <a href="/">
+        <!-- remove the "logo" class from the img so it doesn't pick up
+             the text‑gradient styles, and rely on CSS to constrain its size -->
+        <img src="images/rris_tech logo.png" alt="Rris Technologies logo">
+      </a>
+    </div>
+
+    <!-- hamburger for mobile -->
+    <button id="hamburger" class="hamburger" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Currently accepting new projects</div>
+      <h1>Building <em>software</em><br>that shapes tomorrow</h1>
+      <p class="hero-sub">Rris Technologies delivers cutting-edge software solutions — from elegant web applications to scalable enterprise platforms — engineered for the future.</p>
+      <div class="hero-actions">
+        <a href="#services" class="btn-primary">Explore Services</a>
+        <a href="#contact" class="btn-ghost">
+          Start a Project
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar reveal">
+    <div class="stat">
+      <span class="stat-num">15+</span>
+      <span class="stat-label">Projects Delivered</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">98%</span>
+      <span class="stat-label">Client Satisfaction</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">4+</span>
+      <span class="stat-label">Years Experience</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">8+</span>
+      <span class="stat-label">Expert Engineers</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="services-header reveal">
+      <span class="section-tag">What we do</span>
+      <h2>End-to-end digital solutions</h2>
+      <p>From concept to deployment, we craft technology that drives measurable business results.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🌐</div>
+        <h3>Web Development</h3>
+        <p>High-performance web applications built with modern frameworks. Blazing fast, fully responsive, and engineered to scale with your ambitions.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📱</div>
+        <h3>Mobile Applications</h3>
+        <p>Cross-platform and native mobile apps for iOS and Android that deliver exceptional user experiences and drive real engagement.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">☁️</div>
+        <h3>Cloud & Infrastructure</h3>
+        <p>Robust cloud architecture on AWS, GCP, and Azure. We design systems that are resilient, secure, and cost-optimized.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🤖</div>
+        <h3>AI & Machine Learning</h3>
+        <p>Intelligent automation, predictive analytics, and custom AI models that give your business a decisive competitive edge.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔒</div>
+        <h3>Cybersecurity</h3>
+        <p>Comprehensive security audits, penetration testing, and ongoing protection strategies to keep your systems and data safe.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📊</div>
+        <h3>Data Engineering</h3>
+        <p>Data pipelines, warehouses, and analytics platforms that transform raw data into actionable business intelligence.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"></div>
+        <h3>UI/UX Design</h3>
+        <p>Intuitive, beautiful interfaces crafting through research, wireframing, and prototyping - designed to delight users and drive conversions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-visual reveal">
+      <div class="circuit"></div>
+      <div class="about-badge">
+        <span class="about-badge-num">2023</span>
+        <span class="about-badge-text">Founded with purpose</span>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <span class="section-tag">About Us</span>
+      <h2>Technology with intention</h2>
+      <p>Rris Technologies was founded on a simple belief: great software changes lives. We're a team of passionate engineers, designers, and strategists committed to building digital solutions that are beautiful, functional, and built to last.</p>
+      <p>We work with startups, scale-ups, and enterprise clients across industries — bringing the same level of craftsmanship and care to every project, regardless of size.</p>
+      <div class="values">
+        <div class="value-item">
+          <strong>🎯 Precision</strong>
+          <span>Every line of code, every pixel intentional</span>
+        </div>
+        <div class="value-item">
+          <strong>🚀 Velocity</strong>
+          <span>Fast without sacrificing quality</span>
+        </div>
+        <div class="value-item">
+          <strong>🤝 Partnership</strong>
+          <span>Your success is our success</span>
+        </div>
+        <div class="value-item">
+          <strong>🔮 Innovation</strong>
+          <span>Always ahead of the curve</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="process-header reveal">
+      <span class="section-tag">How we work</span>
+      <h2>A process built for clarity</h2>
+      <p>We follow a proven methodology that keeps you informed and in control at every stage of your project.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="step-num">01</div>
+        <h3>Discovery</h3>
+        <p>We dive deep into your business goals, technical requirements, and user needs to build a solid foundation.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">02</div>
+        <h3>Design</h3>
+        <p>Wireframes, prototypes, and system architecture crafted with precision before a single line of code is written.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">03</div>
+        <h3>Build</h3>
+        <p>Agile development with regular check-ins, transparent progress, and a relentless focus on quality.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">04</div>
+        <h3>Launch & Scale</h3>
+        <p>Smooth deployment, thorough testing, and ongoing support to grow your product as your business scales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section id="tech">
+    <div class="tech-header reveal">
+      <span class="section-tag">Our stack</span>
+      <h2>Technologies we use to serve you best.</h2>
+    </div>
+    <div class="tech-scroll reveal">
+      <div class="tech-track">
+        <div class="tech-chip">⚛️ React</div>
+        <div class="tech-chip">▲ Next.js</div>
+        <div class="tech-chip">📘 TypeScript</div>
+        <div class="tech-chip">🐍 Python</div>
+        <div class="tech-chip">☕ Node.js</div>
+        <div class="tech-chip">🐳 Docker</div>
+        <div class="tech-chip">☸️ Kubernetes</div>
+        <div class="tech-chip">🔥 Firebase</div>
+        <div class="tech-chip">🌿 MongoDB</div>
+        <div class="tech-chip">🐘 PostgreSQL</div>
+        <div class="tech-chip">🤖 TensorFlow</div>
+        <div class="tech-chip">☁️ AWS</div>
+        <div class="tech-chip">🌐 GraphQL</div>
+        <div class="tech-chip">⚡ Redis</div>
+        <!-- Duplicated for seamless infinite scroll loop -->
+        <div class="tech-chip">⚛️ React</div>
+        <div class="tech-chip">▲ Next.js</div>
+        <div class="tech-chip">📘 TypeScript</div>
+        <div class="tech-chip">🐍 Python</div>
+        <div class="tech-chip">☕ Node.js</div>
+        <div class="tech-chip">🐳 Docker</div>
+        <div class="tech-chip">☸️ Kubernetes</div>
+        <div class="tech-chip">🔥 Firebase</div>
+        <div class="tech-chip">🌿 MongoDB</div>
+        <div class="tech-chip">🐘 PostgreSQL</div>
+        <div class="tech-chip">🤖 TensorFlow</div>
+        <div class="tech-chip">☁️ AWS</div>
+        <div class="tech-chip">🌐 GraphQL</div>
+        <div class="tech-chip">⚡ Redis</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-inner">
+      <span class="section-tag">Get in Touch</span>
+      <h2>Ready to build something remarkable?</h2>
+      <p>Tell us about your project and we'll reach out within 24 hours. No obligation, no pressure — just a conversation.</p>
+      <div class="contact-form">
+        <input type="email" placeholder="your@email.com" />
+        <button>Let's Talk</button>
+      </div>
+      <p class="contact-note">Or email us at <span class="email-highlight">hello@rristechnologies.com</span></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Rris Technologies. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+    </div>
+  </footer>
+
+  <!-- Our JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
