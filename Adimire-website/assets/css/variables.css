@@ -1,0 +1,32 @@
+/* ============================================================
+   variables.css — DESIGN TOKENS
+   Change colours, fonts, and spacing here and it updates
+   the entire site automatically.
+   ============================================================ */
+
+:root {
+  /* ── Brand Colours ── */
+  --gold:        #C9922A;   /* Primary brand colour */
+  --gold-light:  #E8B84B;   /* Hover / highlight gold */
+  --accent:      #FF6B1A;   /* Orange accent (used in gradients) */
+
+  /* ── Background Shades ── */
+  --dark:        #0D0F12;   /* Darkest — main page background */
+  --dark2:       #161A20;   /* Slightly lighter — hero left, about, contact */
+  --dark3:       #1E242C;   /* Medium dark — why section */
+  --steel:       #2A3240;   /* Borders and subtle backgrounds */
+
+  /* ── Text Colours ── */
+  --text:        #E8ECF0;   /* Primary body text */
+  --muted:       #8A96A4;   /* Secondary / subheading text */
+  --white:       #FFFFFF;
+
+  /* ── Typography ── */
+  --font-display: 'Bebas Neue', sans-serif;   /* Headings */
+  --font-body:    'Barlow', sans-serif;        /* Body text */
+  --font-cond:    'Barlow Condensed', sans-serif; /* Course card titles */
+
+  /* ── Spacing ── */
+  --section-padding: 100px 8%;
+  --nav-height: 72px;
+}

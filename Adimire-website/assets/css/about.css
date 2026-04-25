@@ -1,0 +1,100 @@
+/* ============================================================
+   about.css — ABOUT SECTION
+   ============================================================ */
+
+.about {
+  background: var(--dark2);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+/* ── Overlapping Images ── */
+.about-images {
+  position: relative;
+  height: 520px;
+}
+
+.about-img-main {
+  position: absolute;
+  top: 0; left: 0;
+  width: 72%; height: 80%;
+  object-fit: cover;
+  border-radius: 4px;
+  filter: brightness(0.65);
+}
+
+.about-img-accent {
+  position: absolute;
+  bottom: 0; right: 0;
+  width: 52%; height: 55%;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 3px solid var(--dark2);
+  filter: brightness(0.7);
+}
+
+/* Floating years badge */
+.about-badge-float {
+  position: absolute;
+  top: 50%; left: 55%;
+  transform: translate(-50%, -50%);
+  background: var(--gold);
+  color: var(--dark);
+  padding: 1.2rem 1.4rem;
+  border-radius: 4px;
+  text-align: center;
+  z-index: 5;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.about-badge-float .big {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  line-height: 1;
+}
+
+.about-badge-float small {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ── Values List ── */
+.about-values {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.value-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem 1.2rem;
+  border-left: 3px solid var(--gold);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 0 4px 4px 0;
+}
+
+.value-icon {
+  font-size: 1.3rem;
+}
+
+.value-item h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.value-item p {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.6;
+}

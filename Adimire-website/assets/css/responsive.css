@@ -1,0 +1,85 @@
+/* ============================================================
+   responsive.css — MOBILE & TABLET BREAKPOINTS
+   Adjust layouts for smaller screens here.
+   ============================================================ */
+
+/* ── Tablet (≤ 900px) ── */
+@media (max-width: 900px) {
+
+  /* Hero stacks vertically */
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-left {
+    padding: 120px 6% 60px;
+  }
+
+  .hero-left::after {
+    display: none; /* Remove diagonal cut on mobile */
+  }
+
+  .hero-right {
+    height: 320px;
+  }
+
+  /* About, Why, Contact go single column */
+  .about-grid,
+  .why-grid,
+  .cta-section {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-images {
+    height: 380px;
+  }
+
+  /* Courses go 2 columns */
+  .courses-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 260px;
+  }
+
+  /* Footer 2 columns */
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ── Mobile (≤ 600px) ── */
+@media (max-width: 600px) {
+
+  /* Hide nav links on small screens */
+  nav .nav-links {
+    display: none;
+    /* TODO: Add a hamburger menu in main.js if needed */
+  }
+
+  /* Courses go single column */
+  .courses-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 240px;
+  }
+
+  /* Large card no longer spans 2 rows on mobile */
+  .course-card.large {
+    grid-row: span 1;
+  }
+
+  /* Stats wrap on small screens */
+  .hero-stats {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  /* Footer single column */
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  /* Accred bar tighter */
+  .accred-bar {
+    gap: 1.2rem;
+  }
+}
